@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "games": {
     "riftbound": {
-      "version": "b8828515556dc7d9",
+      "version": "9b081c05a68c1964",
       "file": "riftbound.json",
-      "sha256": "4f328cc44775703ae3894c98458bf55e3c4d7914c4e999246fc9776ef54a2962"
+      "sha256": "abeb32cdce5a06ab99fb95166cd3f1419f9b17303296f772573bd13f9ff4b7eb"
     }
   }
 }
